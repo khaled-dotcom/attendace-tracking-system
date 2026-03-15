@@ -1,0 +1,12 @@
+Flask
+mtcnn
+opencv-python
+imutils
+numpy
+pandas
+Pillow
+scikit-learn
+tensorflow-cpu==2.21.0
+h5py
+openpyxl
+requests
