@@ -99,3 +99,4 @@ To install and run the Face Attendance System locally, follow these steps:
 
 Contributions to the Face Attendance System are welcome! Feel free to open issues for feature requests, bug fixes, or general improvements. Pull requests are also appreciated.
 # attendace-tracking
+# attendace-tracking-system
